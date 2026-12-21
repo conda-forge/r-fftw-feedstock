@@ -3,7 +3,7 @@
 
 package:
   name: r-fftw
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3ef4d87c17031d14ca071ec8ab4d052f3fcb2c1132544ccb192344e5a047f698
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
